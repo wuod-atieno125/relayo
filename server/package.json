@@ -1,0 +1,19 @@
+{
+  "name": "relayo",
+  "version": "1.0.0",
+  "description": "chatting web aplication",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wuod-atieno125/relayo.git"
+  },
+  "author": "haningtone omondi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wuod-atieno125/relayo/issues"
+  },
+  "homepage": "https://github.com/wuod-atieno125/relayo#readme"
+}
