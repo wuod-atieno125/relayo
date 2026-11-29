@@ -597,7 +597,7 @@ button {
 .landing-footer .logo-image {
   width: 36px;
   height: 36px;
-  border-radius: 10px;
+  border-radius: 50%;
 }
 
 .landing-footer p {
