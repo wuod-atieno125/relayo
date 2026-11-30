@@ -574,52 +574,6 @@ button {
 }
 
 /* =========================================
-   FOOTER
-========================================= */
-
-.landing-footer {
-  max-width: var(--container);
-  margin: auto;
-  padding: 27px 30px;
-  border-top: 1px solid var(--border);
-  background: var(--background);
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-}
-
-.landing-footer .landing-logo {
-  font-size: 21px;
-}
-
-.landing-footer .logo-image {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-}
-
-.landing-footer p {
-  color: var(--text-secondary);
-  font-size: 12px;
-}
-
-.footer-links {
-  display: flex;
-  gap: 20px;
-}
-
-.footer-links a {
-  color: var(--text-secondary);
-  font-size: 13px;
-}
-
-.footer-links a:hover {
-  color: var(--lime);
-}
-
-/* =========================================
    RESPONSIVE DESIGN
 ========================================= */
 
@@ -736,11 +690,6 @@ button {
     padding: 54px 20px;
   }
 
-  .landing-footer {
-    flex-direction: column;
-    text-align: center;
-    padding: 30px 20px;
-  }
 }
 
 @media (max-width: 400px) {
@@ -771,7 +720,4 @@ button {
     padding: 15px;
   }
 
-  .footer-links {
-    gap: 15px;
-  }
 }
