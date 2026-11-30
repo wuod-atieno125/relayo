@@ -1,0 +1,64 @@
+.relayo-footer {
+  width: 100%;
+  max-width: var(--container, 1200px);
+  margin: auto;
+  padding: 27px 30px;
+  border-top: 1px solid var(--border, #2a4158);
+  background: var(--background, #102641);
+  color: var(--text-primary, #f3f7fb);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.relayo-footer .landing-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+
+.relayo-footer .logo-image {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border: 1px solid rgba(197, 239, 99, 0.28);
+  border-radius: 50%;
+}
+
+.relayo-footer p {
+  color: var(--text-secondary, #b5c2d0);
+  font-size: 12px;
+}
+
+.relayo-footer .footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.relayo-footer .footer-links a {
+  color: var(--text-secondary, #b5c2d0);
+  font-size: 13px;
+}
+
+.relayo-footer .footer-links a:hover {
+  color: var(--lime, #c5ef63);
+}
+
+@media (max-width: 900px) {
+  .relayo-footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .relayo-footer .footer-links {
+    gap: 15px;
+  }
+}

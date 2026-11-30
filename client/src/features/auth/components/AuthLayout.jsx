@@ -2,6 +2,7 @@
 
 import "../../../styles/auth.css";
 import logoImage from '../../../assets/logo.jpeg';
+import Footer from '../../../components/Footer.jsx';
 
 export default function AuthLayout({
   title,
@@ -28,22 +29,7 @@ export default function AuthLayout({
         )}
       </section>
 
-      <footer className="auth-footer2 ">
-        <a href="/" className="landing-logo">
-                  <img className="logo-image" src={logoImage} alt="" />
-                  <span>Relayo</span>
-                </a>
-        
-                <p>
-                  © {new Date().getFullYear()} Relayo.
-                  Built for meaningful connections.
-                </p>
-        
-                <div className="footer-links">
-                  <a href="/login">Login</a>
-                  <a href="/register">Register</a>
-                </div>
-      </footer>
+      <Footer />
     </main>
   );
 }

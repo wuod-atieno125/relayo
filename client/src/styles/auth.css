@@ -124,18 +124,35 @@
 }
 
 .password-wrapper input {
-  padding-right: 65px;
+  padding-right: 48px;
 }
 
 .password-toggle {
   position: absolute;
-  right: 12px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
   border: none;
   background: transparent;
-  color: #6651c8;
-  font-size: 12px;
-  font-weight: 700;
+  color: var(--text-secondary, #b5c2d0);
   cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: var(--lime, #c5ef63);
+}
+
+.password-toggle:focus-visible {
+  outline: 2px solid var(--lime, #c5ef63);
+  outline-offset: 1px;
+  border-radius: 6px;
+}
+
+.password-toggle svg {
+  width: 18px;
+  height: 18px;
 }
 
 .field-error {
@@ -206,52 +223,6 @@
   opacity: 0.65;
   cursor: not-allowed;
 }
-/* =========================================
-   FOOTER
-========================================= */
-
-.auth-footer2 {
-  max-width: var(--container);
-  margin: auto;
-  padding: 27px 30px;
-  border-top: 1px solid var(--border);
-  background: var(--background);
-  display: flex;
-  font-size:14px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-}
-
-.auth-footer2 .landing-logo {
-  font-size: 23px;
-}
-footer .logo-image {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-}
-
-footer p {
-  color: var(--text-secondary);
-  font-size: 12px;
-}
-
-.footer-links {
-  display: flex;
-  gap: 20px;
-}
-
-.footer-links a {
-  color: var(--text-secondary);
-  font-size: 13px;
-}
-
-.footer-links a:hover {
-  color: var(--lime);
-}
-
-
 .auth-hint {
   margin: -8px 0 0;
   color: #858398;

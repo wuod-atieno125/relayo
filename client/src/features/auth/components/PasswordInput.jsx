@@ -1,6 +1,7 @@
 
 
 import { useState } from "react";
+import { Eye, EyeOff } from "lucide-react";
 
 export default function PasswordInput({
   label,
@@ -36,7 +37,7 @@ export default function PasswordInput({
           onClick={() => setVisible((current) => !current)}
           aria-label={visible ? "Hide password" : "Show password"}
         >
-          {visible ? "Hide" : "Show"}
+          {visible ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
         </button>
       </div>
 
