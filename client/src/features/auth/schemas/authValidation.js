@@ -28,8 +28,8 @@ export function validateLogin(form) {
 export function validateRegistration(form) {
   const errors = {};
 
-  if (!form.name.trim()) {
-    errors.name = "Full name is required.";
+  if (!form.fullName.trim()) {
+    errors.fullName = "Full name is required.";
   }
 
   if (!form.email.trim()) {

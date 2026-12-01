@@ -2,6 +2,7 @@
 
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import AuthLayout from "../components/AuthLayout";
+import AuthMessage from "../components/AuthMessage";
 import PasswordInput from "../components/PasswordInput";
 import useResetPassword from "../hooks/useResetPassword";
 
@@ -43,7 +44,7 @@ export default function ResetPasswordPage() {
     >
       <form className="auth-form" onSubmit={handleSubmit}>
         {serverError && (
-          <div className="auth-alert">{serverError}</div>
+          <AuthMessage key={serverError} message={serverError} />
         )}
 
         <PasswordInput
