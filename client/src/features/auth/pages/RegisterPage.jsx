@@ -2,6 +2,7 @@
 
 import { Link, useNavigate } from "react-router-dom";
 import AuthLayout from "../components/AuthLayout";
+import AuthMessage from "../components/AuthMessage";
 import PasswordInput from "../components/PasswordInput";
 import useRegister from "../hooks/useRegister";
 
@@ -23,10 +24,11 @@ export default function RegisterPage() {
     const success = await submitRegistration();
 
     if (success) {
-      navigate("/login", {
+      navigate("/verify-email", {
         replace: true,
         state: {
-          message: "Account created successfully. Please sign in.",
+          email: form.email.trim(),
+          message: "Account created successfully. Enter the verification code sent to your email.",
         },
       });
     }
@@ -45,25 +47,25 @@ export default function RegisterPage() {
     >
       <form className="auth-form" onSubmit={handleSubmit}>
         {serverError && (
-          <div className="auth-alert">{serverError}</div>
+          <AuthMessage key={serverError} message={serverError} />
         )}
 
         <div className="auth-field">
           <label htmlFor="name">Full name</label>
 
           <input
-            id="name"
-            name="name"
+            id="fullName"
+            name="fullName"
             type="text"
-            value={form.name}
+            value={form.fullName}
             onChange={handleChange}
             placeholder="Your full name"
             autoComplete="name"
             required
           />
 
-          {errors.name && (
-            <span className="field-error">{errors.name}</span>
+          {errors.fullName && (
+            <span className="field-error">{errors.fullName}</span>
           )}
         </div>
 

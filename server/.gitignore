@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+migrations/.db/
+
+test-database.js
+src/config/.env.js

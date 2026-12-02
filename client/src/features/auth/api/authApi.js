@@ -16,9 +16,21 @@ async function request(endpoint, options = {}) {
   const data = await response.json().catch(() => ({}));
 
   if (!response.ok) {
-    throw new Error(
-      data.message || data.error || "Request failed. Please try again."
-    );
+    const details =
+      data.errors && typeof data.errors === "object"
+        ? Object.values(data.errors).filter(
+            (detail) => typeof detail === "string"
+          )
+        : [];
+    const message = [
+      data.message || data.error || "Request failed. Please try again.",
+      ...details,
+    ].join(" ");
+    const error = new Error(message);
+    error.code = data.code;
+    error.status = response.status;
+    error.details = data.errors;
+    throw error;
   }
 
   return data;
@@ -36,6 +48,20 @@ export const authApi = {
     return request("/auth/register", {
       method: "POST",
       body: JSON.stringify(userData),
+    });
+  },
+
+  verifyEmailOTP(email, otp) {
+    return request("/auth/verify-email", {
+      method: "POST",
+      body: JSON.stringify({ email, otp }),
+    });
+  },
+
+  resendEmailOTP(email) {
+    return request("/auth/resend-otp", {
+      method: "POST",
+      body: JSON.stringify({ email }),
     });
   },
 

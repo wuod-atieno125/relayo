@@ -4,7 +4,7 @@ import { authApi } from "../api/authApi";
 import { validateRegistration } from "../schemas/authValidation";
 
 const initialForm = {
-  name: "",
+  fullName: "",
   email: "",
   password: "",
   confirmPassword: "",
@@ -46,9 +46,10 @@ export default function useRegister() {
       setLoading(true);
 
       await authApi.register({
-        name: form.name.trim(),
+        fullName: form.fullName.trim(),
         email: form.email.trim(),
         password: form.password,
+        confirmPassword: form.confirmPassword,
       });
 
       return true;

@@ -2,6 +2,7 @@
 
 import { Link } from "react-router-dom";
 import AuthLayout from "../components/AuthLayout";
+import AuthMessage from "../components/AuthMessage";
 import useForgotPassword from "../hooks/useForgotPassword";
 
 export default function ForgotPasswordPage() {
@@ -51,7 +52,7 @@ export default function ForgotPasswordPage() {
       ) : (
         <form className="auth-form" onSubmit={handleSubmit}>
           {serverError && (
-            <div className="auth-alert">{serverError}</div>
+            <AuthMessage key={serverError} message={serverError} />
           )}
 
           <div className="auth-field">

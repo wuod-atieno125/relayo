@@ -2,6 +2,7 @@
 
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import AuthLayout from "../components/AuthLayout";
+import AuthMessage from "../components/AuthMessage";
 import PasswordInput from "../components/PasswordInput";
 import useLogin from "../hooks/useLogin";
 
@@ -49,7 +50,7 @@ export default function LoginPage() {
         )}
 
         {serverError && (
-          <div className="auth-alert">{serverError}</div>
+          <AuthMessage key={serverError} message={serverError} />
         )}
 
         <div className="auth-field">
