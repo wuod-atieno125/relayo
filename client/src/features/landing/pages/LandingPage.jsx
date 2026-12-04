@@ -26,6 +26,10 @@ function LandingPage() {
             Log in
           </a>
 
+          <a href="/account" className="login-link">
+            My account
+          </a>
+
           <a href="/register" className="nav-cta">
             Get started
           </a>
