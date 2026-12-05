@@ -25,7 +25,7 @@ export default function LoginPage() {
     const success = await submitLogin();
 
     if (success) {
-      navigate(location.state?.from || "/conversations", {
+      navigate(location.state?.from || "/account", {
         replace: true,
       });
     }
